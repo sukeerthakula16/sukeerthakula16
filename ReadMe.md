@@ -66,7 +66,7 @@ I enjoy building practical software solutions, exploring new technologies, and c
 Master of Science in Computer Science  
 Expected Graduation: May 2027
 
-**Vellore Institute of Technology (VIT)**  
+**Anurag university**  
 Bachelor of Technology in Computer Science and Engineering  
 2021 – 2025
 
